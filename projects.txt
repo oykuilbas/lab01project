@@ -1,0 +1,9 @@
+=== Project Entry ===
+Project Name : HW1
+Team Leader  : Öykü İlbaş
+Team Size    : 1-3
+Project Type : Desktop
+Start Date   : 16.03.2026
+Record Time  : 16/03/2026 22:35:37
+======
+
